@@ -47,7 +47,7 @@ jobs:
       - run: pnpm run license-check
 
       - name: Create or update the version pull request
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           version-script: pnpm run version-packages
           commit-message: "chore: version packages"
@@ -97,7 +97,7 @@ jobs:
       - run: pnpm run check:versions
       - run: pnpm run license-check
       - name: Publish versioned packages
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           publish-script: pnpm run release
         env:
